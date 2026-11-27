@@ -177,6 +177,7 @@ The capstone combines the earlier areas into one system: a coding agent that run
 
 ```text
 Applied-Ai/
+├── Python Essential Modules/    # Built-in Python standard library modules for AI backend engineering
 ├── LLM Fundamentals/            # Tokens, context, sampling, streaming, structured outputs, errors, retries, rate limits
 ├── Tool Calling/                # Schemas, selection, execution, chaining, parallel calls, security, observability
 ├── Embeddings & Vector DB/      # Embeddings, similarity metrics, chunking, pgvector, HNSW/IVF, hybrid search
