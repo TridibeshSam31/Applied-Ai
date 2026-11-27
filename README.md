@@ -79,7 +79,7 @@ Status legend: **Complete** (notes written), **In progress**, **Planned**.
 | 1 | [LLM Fundamentals](./LLM%20Fundamentals) | Tokens, context window, token limits, role-based messages, temperature vs top-p, streaming, structured outputs, error reading, retries, rate limits | Complete |
 | 2 | [Tool Calling](./Tool%20Calling) | Fundamentals, schemas, selection, execution, chaining, parallel calls, security, observability | Complete |
 | 3 | [Embeddings and Vector DB](./Embeddings%20%26%20Vector%20DB) | Embedding fundamentals and models, dimensions, similarity metrics, chunking, pgvector, similarity search, metadata filtering, HNSW and IVF, hybrid search | Complete |
-| 4 | [RAG](./RAG) | Ingestion, chunking, retrieval, reranking, context construction, query transformation, hybrid RAG, evaluation, production architecture | In progress (topic list drafted) |
+| 4 | [RAG](./RAG) | Ingestion, chunking, retrieval, reranking, context construction, query transformation, hybrid RAG, evaluation, production architecture | Complete |
 | 5 | [MCP Engineering Handbook](./mcp-engineering-handbook) | Architecture, primitives, JSON-RPC lifecycle, transports, Python SDK, FastAPI authentication, authorization and threats, observability, production design, Claude integration | Complete |
 | 6 | [Agents](./Agents) | Foundations, ReAct, tool architecture, planning and decomposition, memory, state management, single-agent architecture, error handling, Alembic migrations | Complete |
 | 7 | [Agentic Frameworks](./Agentic%20FrameWorks) | Framework rationale, LangChain fundamentals, models/prompts/parsers, LCEL, tool calling, LangGraph state graphs, nodes & reducers, conditional routing, checkpointing, async & parallel execution | Complete |
@@ -180,7 +180,7 @@ Applied-Ai/
 ├── LLM Fundamentals/            # Tokens, context, sampling, streaming, structured outputs, errors, retries, rate limits
 ├── Tool Calling/                # Schemas, selection, execution, chaining, parallel calls, security, observability
 ├── Embeddings & Vector DB/      # Embeddings, similarity metrics, chunking, pgvector, HNSW/IVF, hybrid search
-├── RAG/                         # Topic list for the RAG module
+├── RAG/                         # 12 topics: ingestion, chunking, retrieval, reranking, context construction, hybrid RAG, evals, production architecture
 ├── mcp-engineering-handbook/    # 10-topic MCP handbook, references, and capstone specification
 ├── Agents/                      # Foundations, ReAct, planning, memory, state, errors, tool architecture
 ├── Agentic FrameWorks/          # LangChain, LCEL, LangGraph state graphs, reducers, conditional loops, checkpointing, parallel execution
